@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pymongo
+numpy
+sentence-transformers
+openai
+requests
+python-dotenv
+httpx
+pytest
